@@ -48,7 +48,7 @@ Rather than simply memorizing implementations, I aim to understand how things wo
 - [x] Binary Search
 - [x] Insertion in Arrays
 - [x] Linked List Operations
-- [ ] Sorting Algorithms
+- [x] Sorting Algorithms
 - [ ] Tree Traversal
 - [ ] Graph Traversal
 - [ ] Dynamic Programming
