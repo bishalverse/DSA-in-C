@@ -25,9 +25,7 @@ void selectionSort(int *arr, int n){
         arr[i] = arr[minIdx];
         arr[minIdx] = temp;        
         
-    }
-    
-    
+    }    
     
 }
 
