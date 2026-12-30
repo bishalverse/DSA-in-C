@@ -64,14 +64,12 @@ struct Node *searchIter(struct Node *root, int val)
         }
     }
 
-    return NULL;
-    
+    return NULL;   
     
 }
 
 int main()
 {
-
     struct Node *root = createNode(10);
     struct Node *p1 = createNode(5);
     struct Node *p2 = createNode(14);
