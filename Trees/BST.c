@@ -68,6 +68,8 @@ int main(){
     struct Node *p2 = createNode(14);
     struct Node *p3 = createNode(3);
     struct Node *p4 = createNode(8);
+    struct Node *p5 = createNode(12);
+    struct Node *p6 = createNode(70);
 
     root->left = p1;
     root->right = p2;
@@ -75,13 +77,16 @@ int main(){
     p1->left = p3;
     p1->right = p4;
 
+    p2->left = p5;
+    p2->right = p6;
+
     /*BST
-    
+
             10
           /    \
          5      14
-        / \
-       3   8
+        / \     / \ 
+       3   8   12  70
     
        
             
