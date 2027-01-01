@@ -37,7 +37,7 @@ Rather than simply memorizing implementations, I aim to understand how things wo
 - [x] Stacks
 - [x] Queues
 - [x] Circular Queues
-- [ ] Trees
+- [x] Trees
 - [ ] Binary Search Trees
 - [ ] Heaps
 - [ ] Graphs
@@ -49,7 +49,7 @@ Rather than simply memorizing implementations, I aim to understand how things wo
 - [x] Insertion in Arrays
 - [x] Linked List Operations
 - [x] Sorting Algorithms
-- [ ] Tree Traversal
+- [x] Tree Traversal
 - [ ] Graph Traversal
 - [ ] Dynamic Programming
 
