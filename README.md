@@ -38,9 +38,9 @@ Rather than simply memorizing implementations, I aim to understand how things wo
 - [x] Queues
 - [x] Circular Queues
 - [x] Trees
-- [ ] Binary Search Trees
+- [x] Binary Search Trees
 - [ ] Heaps
-- [ ] Graphs
+- [x] Graphs
 - [ ] Hash Tables
 
 ### 3. Algorithms
@@ -50,7 +50,7 @@ Rather than simply memorizing implementations, I aim to understand how things wo
 - [x] Linked List Operations
 - [x] Sorting Algorithms
 - [x] Tree Traversal
-- [ ] Graph Traversal
+- [x] Graph Traversal
 - [ ] Dynamic Programming
 
 *Progress will be updated as I continue learning.*
